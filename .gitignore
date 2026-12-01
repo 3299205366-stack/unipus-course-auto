@@ -2,7 +2,8 @@
 .browser-venv/
 __pycache__/
 *.pyc
+登录态.json
 unipus_state.json
-video_final.png
-assessment_result.png
+视频完成截图.png
+答题结果截图.png
 .DS_Store
