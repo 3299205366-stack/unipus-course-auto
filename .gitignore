@@ -1,0 +1,8 @@
+*.venv
+.browser-venv/
+__pycache__/
+*.pyc
+unipus_state.json
+video_final.png
+assessment_result.png
+.DS_Store
